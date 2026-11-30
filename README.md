@@ -40,7 +40,7 @@ Website: beyondhands.netlify.app
 
 Phone: 07853 931199 / +44 7883 162777
 
-Email: Hello@BeyondHands.co.uk
+Email: beyondhands@mail.co.uk
 
 Interactive Tools: Includes a built-in digital Care Planner checklist to help families prepare for care consultations.
 
