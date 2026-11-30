@@ -51,24 +51,18 @@ section {
 
 .logo {
     display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
     align-items: center;
-    gap: 15px;
+    gap: 4px;
+    color: #546157;
+    font-size: .75rem;
+    line-height: 1.25;
 }
 
 .logo img {
-    height: 55px;
-    object-fit: contain;
-}
-
-.logo h2 {
-    font-size: 1.3rem;
-    color: var(--navy);
-    font-weight: 700;
-}
-
-.logo p {
-    font-size: .75rem;
-    color: #666;
+    width: clamp(7rem, 10vw, 8.5rem);
+    height: auto;
 }
 
 .nav-links {
@@ -137,21 +131,6 @@ section {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 40px;
-}
-
-.sidebar-logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.sidebar-logo img {
-    height: 40px;
-}
-
-.sidebar-logo h3 {
-    color: var(--navy);
-    font-size: 1.2rem;
 }
 
 .close-sidebar-btn {
@@ -1005,18 +984,6 @@ select:focus-visible {
     box-shadow: 0 8px 28px rgba(24, 60, 58, .13);
 }
 
-.logo {
-    gap: 12px;
-}
-
-.logo img {
-    height: 52px;
-}
-
-.logo p {
-    line-height: 1.35;
-}
-
 .nav-links {
     align-items: center;
     gap: clamp(14px, 2vw, 28px);
@@ -1353,10 +1320,6 @@ footer .copyright {
         padding-left: 5%;
     }
 
-    .logo p {
-        display: none;
-    }
-
     .nav-links {
         gap: 15px;
     }
@@ -1401,18 +1364,6 @@ footer .copyright {
 
     .navbar {
         padding: 10px 5%;
-    }
-
-    .logo {
-        gap: 9px;
-    }
-
-    .logo img {
-        height: 44px;
-    }
-
-    .logo h2 {
-        font-size: 1.12rem;
     }
 
     .hero-content h1,
@@ -1548,30 +1499,6 @@ section {
 
 .navbar.is-scrolled {
     box-shadow: 0 8px 24px rgba(24, 59, 50, .09);
-}
-
-.logo {
-    flex-shrink: 0;
-    gap: 11px;
-}
-
-.logo img {
-    width: 48px;
-    height: 48px;
-}
-
-.logo h2 {
-    font-family: "DM Sans", sans-serif;
-    font-size: 1.08rem;
-    font-weight: 700;
-    letter-spacing: -.03em;
-}
-
-.logo p {
-    display: block;
-    max-width: 240px;
-    color: #717972;
-    font-size: .68rem;
 }
 
 .nav-links {
@@ -2302,10 +2229,6 @@ footer h4 {
         gap: 16px;
     }
 
-    .logo p {
-        display: none;
-    }
-
     .nav-links {
         gap: 16px;
     }
@@ -2409,11 +2332,6 @@ footer h4 {
 
     .navbar {
         padding: 10px 5%;
-    }
-
-    .logo img {
-        width: 42px;
-        height: 42px;
     }
 
     section {
