@@ -1,6 +1,6 @@
 BeyondHands-Limited
 
-Compassionate support. Practical help. Peace of mind.
+Care beyond the expected
 
 BeyondHands-Limited is a dedicated service platform (hosted at beyondhands.netlify.app) that provides calm, practical, and personal support for carers and families caring for older adults or vulnerable loved ones at home. Their goal is to help individuals stay comfortable, independent, and well-looked after in familiar surroundings while giving carers the breathing space and reassurance they need.
 
