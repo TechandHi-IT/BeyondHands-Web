@@ -1463,7 +1463,7 @@ html {
 body {
     background: #fffdfa;
     color: var(--dark);
-    font-family: "DM Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 16px;
     line-height: 1.7;
 }
@@ -1604,7 +1604,7 @@ section {
     max-width: 750px;
     margin-bottom: 22px;
     color: var(--navy);
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Poppins", sans-serif;
     font-size: clamp(3.5rem, 5.5vw, 5.4rem);
     font-weight: 600;
     line-height: .91;
@@ -1636,7 +1636,7 @@ section {
     min-height: 54px;
     border-radius: 999px;
     padding: 14px 24px;
-    font-family: "DM Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: .86rem;
 }
 
@@ -1753,8 +1753,8 @@ section {
     position: absolute;
     top: 42px;
     right: -38px;
-    color: #8a7a6e;
-    font-family: "Cormorant Garamond", Georgia, serif;
+    color: #75806d;
+    font-family: "Poppins", sans-serif;
     font-size: 1.15rem;
     font-style: italic;
     transform: rotate(5deg);
@@ -1805,7 +1805,7 @@ section {
     align-self: end;
     margin: 0 0 2px;
     color: var(--navy);
-    font-family: "DM Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: .85rem;
 }
 
@@ -1871,7 +1871,7 @@ section {
 
 .card h3 {
     color: var(--navy);
-    font-family: "DM Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 1.02rem;
     font-weight: 700;
     line-height: 1.35;
@@ -1918,7 +1918,7 @@ section {
 }
 
 .step-card h3 {
-    font-family: "DM Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: .97rem;
     font-weight: 700;
 }
@@ -1955,14 +1955,14 @@ section {
 }
 
 .testimonial-card p {
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Poppins", sans-serif;
     font-size: 1.5rem;
     line-height: 1.35;
 }
 
 .testimonial-card strong {
-    color: #7a4a22;
-    font-family: "DM Sans", sans-serif;
+    color: #677461;
+    font-family: "Poppins", sans-serif;
     font-size: .79rem;
 }
 
@@ -2002,7 +2002,7 @@ section {
 }
 
 .price-card h3 {
-    font-family: "DM Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 1rem;
     font-weight: 700;
 }
@@ -2018,7 +2018,7 @@ section {
 
 .contact-box h2,
 .find-us-box h2 {
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Poppins", sans-serif;
     font-size: clamp(2.5rem, 4vw, 3.4rem);
     line-height: 1;
 }
@@ -2188,7 +2188,7 @@ section {
 }
 
 .booking-layout .contact-box h2 {
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Poppins", sans-serif;
     font-size: 3rem;
     line-height: 1;
 }
@@ -2232,7 +2232,7 @@ footer {
 
 footer h3,
 footer h4 {
-    font-family: "DM Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
 }
 
 .call-btn {
@@ -2558,7 +2558,7 @@ footer h4 {
 .booking-faq-prompt h2 {
     margin-bottom: 8px;
     color: var(--navy);
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Poppins", sans-serif;
     font-size: clamp(2rem, 3vw, 2.8rem);
     line-height: 1;
 }
@@ -2640,7 +2640,7 @@ footer h4 {
 .planner-promo h2 {
     margin: 0 0 14px;
     color: var(--navy);
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Poppins", sans-serif;
     font-size: clamp(2.7rem, 4.5vw, 4.3rem);
     line-height: .98;
 }
@@ -2870,7 +2870,7 @@ footer h4 {
 .planner-group h2 {
     margin-bottom: 17px;
     color: var(--navy);
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Poppins", sans-serif;
     font-size: 1.9rem;
     line-height: 1;
 }
@@ -3204,135 +3204,39 @@ footer ul.footer-links-two-col li {
     }
 }
 
-/* ============================================================
-   Logo palette accents
-   Primary   = green   (#64AA15) — CTAs and highlights
-   Secondary = orange  (#FB6A03) — links, outlines, emphasis
-   Brown wordmark stays as ink for text and dark sections.
-   ============================================================ */
-
-/* Primary — green calls to action */
+/* Brand typography: Poppins matches the geometric sans-serif used in the logo. */
+body,
+button,
+input,
+textarea,
+select,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.section-title,
+.hero-content h1,
+.page-hero .hero-content h1,
+.testimonial-card p,
+.contact-box h2,
+.find-us-box h2,
+.image-caption,
+.feature-card h3,
+.testimonial-card strong,
+.price-card h3,
 .btn,
-.nav-cta,
-.contact-form button {
-    background: var(--leaf-deep);
-}
-
-.btn:hover,
-.nav-cta:hover,
-.contact-form button:hover {
-    background: #3a660c;
-}
-
-.call-btn {
-    background: var(--leaf-deep);
-}
-
-.section-title::after {
-    background: var(--orange);
-}
-
-.price-card {
-    border-top-color: var(--orange);
-}
-
-.card:hover {
-    border-color: rgba(251, 106, 3, .45);
-}
-
-.step-number {
-    background: var(--leaf-deep);
-}
-
-/* Secondary — orange links and accents */
-.nav-links a:hover,
-.nav-links a[aria-current="page"],
-.inline-btn,
-.hero-text-link i,
-.hero-highlights i,
-.contact-info i,
-.sidebar-footer p i,
-.faq-search > label i,
-.legal-content a,
-.faq-item summary::after {
-    color: var(--orange-deep);
-}
-
 .btn-outline {
-    border-color: var(--orange-deep);
-    color: var(--orange-deep);
+    font-family: "Poppins", sans-serif;
 }
 
-.btn-outline:hover {
-    background: var(--orange-deep);
-    color: var(--white);
-}
-
-.sidebar-links li a:hover {
-    background: var(--orange-deep);
-    color: var(--white);
-}
-
-.badge {
-    border: 1px solid rgba(251, 106, 3, .28);
-    background: #fbe9da;
-    color: var(--orange-deep);
-}
-
-/* Headline emphasis picks up the secondary orange */
-.hero-content h1 em,
-.page-hero .hero-content h1 em {
-    color: var(--orange-deep);
-}
-
-/* Icon tiles use the primary green; checkmarks stay green too */
-.card > i,
-.feature-card i,
-.price-card i,
-.planner-promo-icon,
-.image-note-icon {
-    background: var(--sage-pale);
-    color: var(--leaf-deep);
-}
-
-.card li i,
-.summary-list i {
-    color: var(--leaf-deep);
-}
-
-.planner-check input,
-.planner-progress progress {
-    accent-color: var(--leaf-deep);
-}
-
-/* Orange tint on brown/dark surfaces */
-.why-list i,
-footer i,
-.topbar i,
-.page-hero .hero-kicker {
-    color: #f7c89e;
-}
-
-.hero-kicker > span {
-    background: var(--orange);
-}
-
-.page-hero .hero-kicker > span {
-    background: var(--orange);
-}
-
-.page-hero .hero-content h1 em {
-    color: #f7c89e;
-}
-
-.contact-info a,
-.consultation-card a,
-.support-finder-result a,
-.faq-no-results a {
-    text-decoration-color: rgba(251, 106, 3, .45);
-}
-
-.form-status.is-success,
-.planner-status.is-success {
-    color: var(--leaf-deep);
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.section-title {
+    font-weight: 700;
 }
